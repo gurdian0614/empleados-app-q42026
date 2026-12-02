@@ -1,5 +1,4 @@
 import useFormularioEmpleado from "../hooks/useFormularioEmpleado";
-import type { Empleado } from "../types/Empleado";
 import type { Props } from "../types/Props";
 
 const FormularioEmpleado: React.FC<Props> = ({
@@ -37,7 +36,7 @@ const FormularioEmpleado: React.FC<Props> = ({
                 </div>
 
                 <div className="flex gap-2 justify-end">
-                    <button className="px-4 py-2 bg-gray-200 rounded" onClick={manejarCancelar}>Cancelar</button>
+                    <button className="px-4 py-2 bg-gray-200 rounded" type="button" onClick={manejarCancelar}>Cancelar</button>
                     <button className="px-4 py-2 bg-gray-800 text-white rounded" type="submit">{ empleadoEditar ? "Actualizar" : "Agregar" }</button>
                 </div>
             </form>

@@ -26,7 +26,7 @@ const useFormularioEmpleado = (
         }
     }, [empleadoEditar]);
 
-    const manejarEnvio = (e: React.ChangeEvent<HTMLFormElement>): void => {
+    const manejarEnvio = (e: React.FormEvent<HTMLFormElement>): void => {
         e.preventDefault();
 
         if (!formularioDatos.nombre.trim()) {
@@ -64,7 +64,7 @@ const useFormularioEmpleado = (
         }));
     };
 
-    const manejarCancelar = (e: React.ChangeEvent<HTMLButtonElement>): void => {
+    const manejarCancelar = (e: React.MouseEvent<HTMLButtonElement>): void => {
         e.preventDefault();
         setFormularioDatos(empleadoObj);
         setEmpleadoEditar(null);
