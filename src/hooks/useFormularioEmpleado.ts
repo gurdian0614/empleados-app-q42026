@@ -26,7 +26,7 @@ const useFormularioEmpleado = (
         }
     }, [empleadoEditar]);
 
-    const manejarEnvio = (e: React.FormEvent<HTMLFormElement>): void => {
+    const manejarEnvio = (e: React.SubmitEvent<HTMLFormElement>): void => {
         e.preventDefault();
 
         if (!formularioDatos.nombre.trim()) {
