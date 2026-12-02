@@ -12,13 +12,13 @@ const GestorEmpleado: React.FC = () => {
     } = useEmpleado();
 
     return(
-        <div>
-            <h1>
+        <div className="container mx-auto p-4 max-w-4xl">
+            <h1 className=" text-4xl font-bold text-center my-6 text-gray-800">
                 Gestor de Empleados
             </h1>
 
-            <div>
-                <div>
+            <div className="grid grdi-cols-1 md:grid-cols-3 gap-6">
+                <div className="md:col-span-1">
                     <FormularioEmpleado
                         guardarEmpleado={guardarEmpleado}
                         empleadoEditar={empleadoEditar}
@@ -26,7 +26,7 @@ const GestorEmpleado: React.FC = () => {
                     />
                 </div>
 
-                <div>
+                <div className="md:col-span-2">
                     <ListaEmpleado
                         empleados={empleados}
                         setEmpleadoEditar={setEmpleadoEditar}
